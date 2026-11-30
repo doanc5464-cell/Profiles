@@ -1,147 +1,66 @@
 <!DOCTYPE html>
-<html lang="vi">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hội bạn thân - Đoàn Đức Chung</title>
-    <style>
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-        }
-        body {
-            background: #f0f2f5;
-            padding: 40px 20px;
-            color: #333;
-        }
-        .container {
-            max-width: 1000px;
-            margin: 0 auto;
-            background: #fff;
-            padding: 30px;
-            border-radius: 16px;
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
-        }
-        .header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 25px;
-            flex-wrap: wrap;
-            gap: 15px;
-        }
-        h1 {
-            color: #2c3e50;
-            font-size: 24px;
-        }
-        .btn-back {
-            text-decoration: none;
-            background: #e2e8f0;
-            color: #334155;
-            padding: 10px 18px;
-            border-radius: 8px;
-            font-weight: 600;
-            font-size: 14px;
-            transition: background 0.2s;
-        }
-        .btn-back:hover {
-            background: #cbd5e1;
-        }
-        .table-wrapper {
-            overflow-x: auto;
-        }
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            text-align: left;
-        }
-        th, td {
-            padding: 14px 16px;
-            border-bottom: 1px solid #e2e8f0;
-        }
-        th {
-            background-color: #667eea;
-            color: white;
-            font-weight: 600;
-            white-space: nowrap;
-        }
-        tr:hover {
-            background-color: #f8fafc;
-        }
-        .empty-row td {
-            color: #94a3b8;
-            font-style: italic;
-            text-align: center;
-        }
-    </style>
+    <meta charset="utf-8">
+    <title>Friends Profile</title>
 </head>
 <body>
-
-    <div class="container">
-        <div class="header">
-            <h1>Danh sách 5 người bạn thân</h1>
-            <a href="index.html" class="btn-back">← Quay lại trang cá nhân</a>
-        </div>
-
-        <div class="table-wrapper">
-            <table>
-                <thead>
-                    <tr>
-                        <th>Tên</th>
-                        <th>Lớp</th>
-                        <th>Trường</th>
-                        <th>Giới tính</th>
-                        <th>Nơi sinh sống</th>
-                        <th>Ghi chú</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td><strong>Trần Minh Chiến</strong></td>
-                        <td>12B</td>
-                        <td>THPT-Đồng Gia</td>
-                        <td>Nam</td>
-                        <td>Hải Phòng, xã Kim Thành</td>
-                        <td>Tính cách hoà đồng, thân thiện</td>
-                    </tr>
-                    <tr>
-                        <td><strong>Trần Minh Quang</strong></td>
-                        <td>12B</td>
-                        <td>THPT-Đồng Gia</td>
-                        <td>3</td>
-                        <td>Hải Phòng, xã Kim Thành</td>
-                        <td>Chubby và vui tính</td>
-                    </tr>
-                    <tr>
-                        <td><strong>Nguyễn Trần Ngọc Sang</strong></td>
-                        <td>12B</td>
-                        <td>THPT-Đồng Gia</td>
-                        <td>Nam</td>
-                        <td>Hải Phòng, xã Kim Thành</td>
-                        <td>Idol gần 100k follow và có cái cằm sắc bén</td>
-                    </tr>
-                    <tr>
-                        <td><strong>Phí Văn Tiến Đạt</strong></td>
-                        <td>12B</td>
-                        <td>THPT-Đồng Gia</td>
-                        <td>Nam</td>
-                        <td>Hải Phòng, xã Kim Thành</td>
-                        <td>Nhỏ con, gầy và hay chọc người khác</td>
-                    </tr>
-                    <tr class="empty-row">
-                        <td>(Để trống)</td>
-                        <td>-</td>
-                        <td>-</td>
-                        <td>-</td>
-                        <td>-</td>
-                        <td>-</td>
-                    </tr>
-                </tbody>
-            </table>
-        </div>
-    </div>
-
+    <h1><b>5 người bạn thân</b></h1>
+    <hr>
+    <table border="2">
+            <tr>
+                    <th>Tên</th>
+                    <th>Tuổi</th>
+                    <th>Giới Tính</th>
+                    <th>Lớp</th>
+                    <th>Trường</th>
+                    <th>Ghi Chú</th>
+            </tr>
+            <tr>
+                    <td>Trần Minh Chiến</td>
+                    <td>17</td>
+                    <td>Nam</td>
+                    <td>12B</td>
+                    <td>THPT-Đồng Gia</td>
+                    <td>body MCuong</td>
+            </tr>
+            <tr>
+                    <td>Nguyễn Trần Ngọc Sang</td>
+                    <td>17</td>
+                    <td>3</td>
+                    <td>12B</td>
+                    <td>THPT-Đồng Gia</td>
+                    <td>Body đầy đặn lôi cuốn người nhìn</td>
+            </tr>
+            <tr>
+                    <td>Nguyễn Trần Ngọc Sang</td>
+                    <td>17</td>
+                    <td>Nam</td>
+                    <td>12B</td>
+                    <td>THPT-Đồng Gia</td>
+                    <td>Cằm sắc bén ngang và luôn trong trạng thái farm aura</td>
+            </tr>
+            <tr>
+                    <td>Phí Văn Tiến Đạt</td>
+                    <td>17</td>
+                    <td>Nam</td>
+                    <td>12B</td>
+                    <td>THPT-Đồng Gia</td>
+                    <td>body gầy nghiện</td>
+            </tr>
+            <tr>
+                    <td>Trống</td>
+                    <td>Trống</td>
+                    <td>Trống</td>
+                    <td>Trống</td>
+                    <td>Trống</td>
+                    <td>Trống</td>
+            </tr>
+    </table>
+        <h3>Profiles 5 người</h3>
+        <li><a href="https://www.facebook.com/share/151TSjjquGH/?mibextid=wwXIfr">Chiến</li>
+        <li><a href="https://www.facebook.com/share/1JbRvomENb/?mibextid=wwXIfr">Quang</li>
+        <li><a href="https://www.facebook.com/share/1Dxgsqodij/?mibextid=wwXIfr">Sang</li>
+        <li><a href="https://www.facebook.com/share/1AvxG4TA37/?mibextid=wwXIfr">Đạt</li>
+        
 </body>
 </html>
